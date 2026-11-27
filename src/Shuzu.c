@@ -10,9 +10,8 @@ int main()
     int min_one(int array[hang][lie]); 
 
     output(array);
-    int min = min_one(array);
 
-    printf("最小元素为：%d", min);
+    printf("最小元素为：%d", min_one(array));
 
     return 0;
 }
